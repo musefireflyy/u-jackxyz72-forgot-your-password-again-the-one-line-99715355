@@ -9,6 +9,7 @@ import os
 
 # The older note is the personal detail: this has happened before,
 # and past-me already tried to warn present-me about it.
+# Finisher re-check (27 Dec): output stays one line under the gate.
 EXCUSE = (
     "Again? I wrote it on the sticky note under my keyboard, "
     "right over my older note that says: stop writing passwords there."
